@@ -15,3 +15,33 @@ mkdir backend
 ```
 django-admin startproject backend
 ```
+## Create the app called todo
+```
+python manage.py startapp todo
+```
+## Run django server
+```
+python manage.py runserver
+```
+## Database setup
+### Create model
+```
+from django.db import models
+
+
+class Question(models.Model):
+    question_text = models.CharField(max_length=200)
+    pub_date = models.DateTimeField('date published')
+
+
+class Choice(models.Model):
+    question = models.ForeignKey(Question, on_delete=models.CASCADE)
+    choice_text = models.CharField(max_length=200)
+    votes = models.IntegerField(default=0)
+```
+### Activatemodel
+```
+python manage.py makemigrations todo
+```
+```
+python manage.py migrate
