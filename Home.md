@@ -1,1 +1,1 @@
-# Getting start with Django
+# Getting started with Django
