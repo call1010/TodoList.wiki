@@ -46,4 +46,6 @@ python manage.py migrate
 ```
 ## Django Admin
 ### Create an admin user
-```python manage.py createsuperuser```
+```
+python manage.py createsuperuser
+```
