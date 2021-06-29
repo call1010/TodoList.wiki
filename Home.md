@@ -24,24 +24,26 @@ python manage.py startapp todo
 python manage.py runserver
 ```
 ## Database setup
-### Create model
+### Create model (example)
 ```
 from django.db import models
-
 
 class Question(models.Model):
     question_text = models.CharField(max_length=200)
     pub_date = models.DateTimeField('date published')
-
 
 class Choice(models.Model):
     question = models.ForeignKey(Question, on_delete=models.CASCADE)
     choice_text = models.CharField(max_length=200)
     votes = models.IntegerField(default=0)
 ```
-### Activatemodel
+### Activate model
 ```
 python manage.py makemigrations todo
 ```
 ```
 python manage.py migrate
+```
+## Django Admin
+### Create an admin user
+```python manage.py createsuperuser```
