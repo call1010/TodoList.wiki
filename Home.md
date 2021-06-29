@@ -1,1 +1,1 @@
-Welcome to the TodoList wiki!
+# Getting start with Django
