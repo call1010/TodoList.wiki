@@ -1,11 +1,11 @@
-- [React JS documentation](https://create-react-app.dev/)
+- [React JS documentation](https://github.com/facebook/create-react-app#creating-an-app)
 
 # Getting started React JS
 ## Create app
 ```
 npx create-react-app frontend
 ```
-## Move and activate server
+## Move and activate the server
 ```
 cd frontend
 ```
