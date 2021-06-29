@@ -4,7 +4,7 @@
 ```
 mkdir django_project
 ```
-then into the folder create a new folder backend
+- then into the folder create a new folder backend
 ```
 cd django_project
 ```
